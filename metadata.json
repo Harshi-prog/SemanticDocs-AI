@@ -1,0 +1,5 @@
+{
+  "name": "SemanticSearch AI",
+  "description": "A hallucination-free semantic search engine using vector embeddings for high-precision document retrieval and Q&A.",
+  "requestFramePermissions": []
+}
